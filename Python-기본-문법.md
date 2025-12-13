@@ -45,7 +45,7 @@ set | {'a', 'b', 'c'} | 가능 (Mutable) | 순서 X, 중복 불가능
 논리 | and, or, not | 그리고, 또는, 아니다 | A and B
 
 ## 4. 조건문 (if, elif, else)
-```
+```Python
 temperature = 28
 
 if temperature > 30:
@@ -59,7 +59,7 @@ else:
 ## 5. 반복문 (Loops)
 #### A. for 반복문
 시퀀스(리스트, 문자열 등)의 각 요소를 순회합니다.
-```
+```Python
 # 리스트 순회
 colors = ['red', 'green', 'blue']
 for color in colors:
@@ -72,7 +72,7 @@ for i in range(3): # 0, 1, 2
 
 ##### B. while 반복문
 조건이 참(True)인 동안 코드를 반복 실행합니다.
-```
+```Python
 count = 5
 while count > 0:
     print(f"카운트: {count}")

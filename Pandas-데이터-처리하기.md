@@ -11,7 +11,7 @@
  - 다양한 데이터의 분석과 전처리에 유용
 
 #### 기본 DataFrame 생성
-'''python
+```python
 # 기본 DataFrame 생성
 data = {
     'name': ['김철수', '이영희', '박민수', '정수진', '최동현'],
@@ -20,7 +20,7 @@ data = {
     'skills': ['Python, ML', 'Python, SQL', 'Java, Python', 'R, Python', 'Python, DL']
 }
 df = pd.DataFrame(data)
-'''
+```
 
 
 #### DataFrame의 특징

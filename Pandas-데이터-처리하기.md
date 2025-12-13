@@ -46,5 +46,21 @@ df.describe() : 기본적인 통계분석 결과 제공
 - 단어수: `.str.split().str.len()`
 
 #### 시계열 데이터
- - 변환: dt.to_datetime()
- - 속성: dt.year, dt.month, dt.hour
+ - 변환: `dt.to_datetime()`
+ - 속성: `dt.year, dt.month, dt.hour`
+
+## Pandas의 고급 데이터 처리
+### 병합/조인
+#### 피벗 테이블
+- pivot_table(): 행.열 기준 데이터 요약
+  - `pivot = df.pivot_table(values='age', index='department', aggfunc='mea')`
+- DataFrame 생성 및 파일 입추력 (CSV, JSON)
+- 컬럼.행 선택, 조건 필터링
+- `apply/str` 메서드로 데이터 변환
+- `groupby/agg`로 그룹별 통계
+- 데이터 병합, 피벗테이블 작성
+
+
+
+
+

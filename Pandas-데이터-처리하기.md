@@ -29,11 +29,11 @@ df.describe() : 기본적인 통계분석 결과 제공
 
 ####  파생변수: dictionary와 유사한 방식으로 추가
  - 데이터 값 변환, 함수 적용, 새로운 컬럼 생성 가능
-    `df['level'] = df['age'].apply(lamda x: '성인' if x > 20 else '미성년')`
-     - level 값 = 성인 혹은 미성년의 값을 가지는 Categorycal Data
+    - `df['level'] = df['age'].apply(lamda x: '성인' if x > 20 else '미성년')`
+    - level 값 = 성인 혹은 미성년의 값을 가지는 Categorycal Data
 
-    `df['has_python] = df['skills].str.contains("Python")`
-     - has_python 값 = 'skills'항의 "Python" 포함에 따라 True/False를 갖는 Boolean Data
+    - `df['has_python] = df['skills].str.contains("Python")`
+    - has_python 값 = 'skills'항의 "Python" 포함에 따라 True/False를 갖는 Boolean Data
 
 #### groupby
  - 특정 기준으로 묶어서 통계 계산

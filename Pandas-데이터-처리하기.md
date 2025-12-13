@@ -35,6 +35,9 @@ df.describe() : 기본적인 통계분석 결과 제공
     - `df['has_python] = df['skills].str.contains("Python")`
       - has_python 값 = 'skills'항의 "Python" 포함에 따라 True/False를 갖는 Boolean Data
 
+    - `df['skills_count'] = df['skills'].str.split(',').str.len()`
+      - str로 항목 중 ','를 구분자로 갯수를 반
+
 #### groupby
  - 특정 기준으로 묶어서 통계 계산
 

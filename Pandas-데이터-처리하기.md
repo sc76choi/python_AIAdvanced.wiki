@@ -10,6 +10,19 @@
  - DataFrame은 Serise의 결합 형태
  - 다양한 데이터의 분석과 전처리에 유용
 
+#### 기본 DataFrame 생성
+'''python
+# 기본 DataFrame 생성
+data = {
+    'name': ['김철수', '이영희', '박민수', '정수진', '최동현'],
+    'department': ['AI개발팀', '데이터팀', 'AI개발팀', '데이터팀', 'AI개발팀'],
+    'experience': [3,5,2,7,4],
+    'skills': ['Python, ML', 'Python, SQL', 'Java, Python', 'R, Python', 'Python, DL']
+}
+df = pd.DataFrame(data)
+'''
+
+
 #### DataFrame의 특징
 ```python
 df.shspe : 데이터프레임의 크기(행,열) 확인가능

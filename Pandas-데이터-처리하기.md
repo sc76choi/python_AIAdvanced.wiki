@@ -76,7 +76,14 @@ df.describe() : 기본적인 통계분석 결과 제공
 - `groupby/agg`로 그룹별 통계
 - 데이터 병합, 피벗테이블 작성
 
+#### 기본 문자열 처리
+```
+# 문자열 처리
+print(df['skills'].str.split(','))
 
+for idx, row in df.iterrows():
+    print(f"{row['name']}: {row['skills']}")
+```
 
 
 
